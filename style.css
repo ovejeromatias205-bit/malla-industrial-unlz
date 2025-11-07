@@ -1,0 +1,34 @@
+
+:root{
+  --bg:#f7f8fa;
+  --card:#ffffff;
+  --accent:#0b5cff;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, Helvetica, sans-serif; margin:0; background:var(--bg); color:#111}
+.container{max-width:1100px; margin:0 auto; padding:20px}
+.site-header{background:linear-gradient(90deg,#0b5cff33,#7aa2ff22); border-bottom:1px solid #e6eefc}
+.site-header .container{padding:28px 20px}
+h1{margin:0 0 6px; font-size:22px}
+.subtitle{margin:0 0 8px; color:var(--muted)}
+.actions{margin-top:10px}
+.btn{display:inline-block; padding:10px 14px; background:var(--accent); color:white; text-decoration:none; border-radius:8px; font-weight:600}
+
+.grid-intro{background:var(--card); padding:16px; border-radius:10px; margin-top:18px; box-shadow:0 6px 18px rgba(12,20,60,0.04)}
+.malla-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:18px}
+
+/* semester card */
+.semestre{background:var(--card); padding:14px; border-radius:10px; box-shadow:0 8px 24px rgba(12,20,60,0.04)}
+.semestre h3{margin:0 0 10px; font-size:16px; color:var(--accent)}
+.semestre ul{margin:0; padding-left:18px; color:#222}
+.semestre li{margin-bottom:6px; font-size:14px}
+
+/* notes & footer */
+.notes{margin-top:20px; background:var(--card); padding:16px; border-radius:10px}
+.site-footer{margin-top:28px; padding:18px 0; text-align:center; color:var(--muted)}
+
+/* responsive */
+@media (min-width:900px){ .malla-grid{grid-template-columns:repeat(3,1fr)} }
+@media (min-width:1200px){ .malla-grid{grid-template-columns:repeat(5,1fr)} }
+@media (max-width:480px){ .malla-grid{grid-template-columns:1fr} .container{padding:12px} h1{font-size:18px} }
